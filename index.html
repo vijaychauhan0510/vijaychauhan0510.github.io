@@ -5,7 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vijay Chauhan | Backend Developer</title>
 <meta name="description" content="Backend developer with 10+ years of industry experience in APIs, microservices, cloud, databases and connected-device platforms.">
-<style>
+.sheet { background:#fff; border:1px solid var(--line); border-radius:12px; padding:clamp(22px,5vw,56px); }
+.sheet-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:16px; padding-bottom:24px; border-bottom:3px solid var(--accent); }
+.sheet-head h2 { margin-bottom:6px; }
+.sheet-head a { color:var(--accent); overflow-wrap:anywhere; }
+.sheet h3 { margin:40px 0 16px; color:var(--accent); font-size:23px; }
+.sheet h4 { margin:0 0 8px; font-size:19px; line-height:1.3; }
+.sheet ul { margin:0; padding-left:20px; }
+.sheet li { margin-bottom:8px; }
+.job { padding:24px 0; border-top:1px solid var(--line); }
+.job:first-of-type { border-top:0; padding-top:0; }
+.job dl { margin-top:16px; }
+.print-btn { padding:11px 18px; border:0; border-radius:8px; background:var(--accent); color:#fff; font:inherit; font-weight:600; cursor:pointer; }
+.print-btn:focus-visible { outline:3px solid var(--sun); outline-offset:3px; }
+@media print {
+  .top, .years, footer, .print-btn, main > section:not(#resume) { display:none; }
+  body { background:#fff; font-size:11pt; line-height:1.45; }
+  #resume, .sheet { padding:0; border:0; }
+  .sheet h3 { margin:22px 0 10px; }
+  .sheet h3, .sheet h4 { break-after:avoid; }
+  .sheet dl { grid-template-columns:140px 1fr; gap:6px 18px; }
+  .job { padding:14px 0; }
+}
+  <style>
   :root { --deep:#0c2f35; --ink:#152b30; --muted:#4d6268; --line:#d3dfde; --bg:#f4f8f6; --accent:#0a6c5e; --sun:#ffc857; }
   * { box-sizing:border-box; }
   html { scroll-behavior:smooth; }
@@ -70,7 +92,7 @@
   <div class="wrap">
     <nav aria-label="Main">
       <strong>Vijay Chauhan</strong>
-      <div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+      <div><a href="#work">Work</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div>
     </nav>
     <div class="hero">
       <div>
@@ -161,19 +183,127 @@
     </div>
   </section>
 
-  <section id="skills">
-    <div class="wrap">
-      <h2>Skills</h2>
+ <section id="resume">
+  <div class="wrap">
+    <div class="sheet">
+      <div class="sheet-head">
+        <div>
+          <h2>Vijay Chauhan</h2>
+          <p>Backend Developer, 10+ years of industry experience</p>
+          <p><a href="mailto:vijaychauhan0510@gmail.com">vijaychauhan0510@gmail.com</a></p>
+        </div>
+        <button class="print-btn" type="button" onclick="window.print()">Print or save as PDF</button>
+      </div>
+
+      <h3>Executive summary</h3>
+      <ul>
+        <li><b>Experience:</b> 10+ years in digital transformation, from development to delivery.</li>
+        <li><b>Technical expertise:</b> C#, .NET, ASP.NET Core 8, Entity Framework (Code First), SQL Server, PostgreSQL, Oracle and Azure cloud services.</li>
+        <li><b>Project leadership:</b> Hands-on development combined with leading project teams and managing resources.</li>
+        <li><b>Delivery:</b> Self-motivated and organized, with a focus on timely, high-quality results.</li>
+        <li><b>Agile:</b> Sprint planning, daily Scrum meetings, sprint reviews and retrospectives.</li>
+        <li><b>Client communication:</b> Direct contact with clients during development and after deployment.</li>
+        <li><b>DevOps:</b> Continuous integration and delivery with TFS, GitHub and Azure DevOps.</li>
+      </ul>
+
+      <h3>Technical skills</h3>
       <dl>
-        <dt>Backend</dt><dd>C#, .NET, ASP.NET Core, MVC, Web API, Entity Framework</dd>
+        <dt>Technologies</dt><dd>C#, .NET, ASP.NET, ASP.NET Core 8, Entity Framework (Code First), MVC, Web API, JavaScript, jQuery, HTML5, CSS</dd>
         <dt>Databases</dt><dd>SQL Server, PostgreSQL, Oracle</dd>
-        <dt>Cloud and messaging</dt><dd>Azure Key Vault, Azure SQL, Azure Service Bus, AWS, HiveMQ</dd>
-        <dt>Front end</dt><dd>JavaScript, jQuery, HTML5, CSS</dd>
-        <dt>Delivery</dt><dd>GitHub, Azure DevOps, TFS, SonarQube, PowerShell, Scrum</dd>
-        <dt>Education</dt><dd>Master of Computer Application, Ahmedabad University</dd>
+        <dt>Cloud and messaging</dt><dd>Azure Key Vault, Azure SQL Database, Azure Service Bus, HiveMQ, AWS virtual machines, Amazon S3</dd>
+        <dt>AI tools</dt><dd>GitHub Copilot</dd>
+        <dt>Scripting</dt><dd>PowerShell</dd>
+        <dt>IDEs and tools</dt><dd>Visual Studio 2022, Visual Studio Code, Postman, SonarQube</dd>
+        <dt>Source control</dt><dd>GitHub, TFS, Bitbucket</dd>
+        <dt>Job functions</dt><dd>Analysis, documentation, design, development, team leadership and mentoring</dd>
+        <dt>Methodologies</dt><dd>Agile (Scrum), Waterfall</dd>
       </dl>
+
+      <h3>Project details</h3>
+
+      <article class="job">
+        <h4>Video surveillance platform</h4>
+        <p>An application for configuring, onboarding and managing network video recorders and cameras. It supports real-time monitoring, reboots, resets, and software and firmware updates. A Redis cache serves device information to the monitoring dashboard, with two-way communication between devices and the cloud.</p>
+        <dl>
+          <dt>Role</dt><dd>Development and technical support</dd>
+          <dt>Contribution</dt><dd><ul>
+            <li>Developed microservices for various modules.</li>
+            <li>Coordinated end-to-end workflows with front-end and QA teams and obtained stakeholder sign-off.</li>
+            <li>Reviewed pull requests and verified changes on the test server before deployment.</li>
+            <li>Discussed enhancements and planned new features with the client.</li>
+          </ul></dd>
+          <dt>Technology</dt><dd>C#, .NET 8, PostgreSQL, Redis, Azure services, HiveMQ, GitHub Copilot</dd>
+        </dl>
+      </article>
+
+      <article class="job">
+        <h4>Hotel room configuration and monitoring</h4>
+        <p>A web application for configuring hotel rooms on SVG floor plans and viewing their status on an interactive map. SQL Server stored procedures refresh room information periodically.</p>
+        <dl>
+          <dt>Role</dt><dd>Development and verification</dd>
+          <dt>Contribution</dt><dd><ul>
+            <li>Developed API endpoints and integrated them with the front end.</li>
+            <li>Worked with the QA team on observations and improvements.</li>
+            <li>Handled technical documentation, code review and client communication.</li>
+          </ul></dd>
+          <dt>Technology</dt><dd>C#, .NET Core, SQL Server, Angular, AWS virtual machines, Amazon S3</dd>
+        </dl>
+      </article>
+
+      <article class="job">
+        <h4>Private car insurance portal</h4>
+        <p>A portal for buying and renewing car insurance. Customers can choose add-ons, adjust the Insured Declared Value within the permitted limit and share quotations by email. Policy documents are sent by email and WhatsApp, and customers can resume an unfinished purchase from an emailed link.</p>
+        <dl>
+          <dt>Role</dt><dd>Development and technical support</dd>
+          <dt>Contribution</dt><dd><ul>
+            <li>Took part in daily client stand-ups and weekly sprint planning.</li>
+            <li>Assigned tasks, followed up on progress and explained functional flows to the team.</li>
+            <li>Enhanced the application, monitored deployments and supported unit testing.</li>
+            <li>Resolved issues and code conflicts with the team and client.</li>
+            <li>Shared meeting minutes and maintained project documents.</li>
+          </ul></dd>
+          <dt>Technology</dt><dd>C#, .NET Core, MVC, Web API, HTML5, CSS3, JavaScript, jQuery, Oracle</dd>
+        </dl>
+      </article>
+
+      <article class="job">
+        <h4>Meeting room management system</h4>
+        <p>An international product with two applications. A WPF desktop console handles device configuration, remote monitoring, reporting, upgrades and error logs. An application for Windows CE devices syncs with Microsoft Exchange and controls hardware such as status LEDs.</p>
+        <dl>
+          <dt>Role</dt><dd>Development, verification and technical support</dd>
+          <dt>Contribution</dt><dd><ul>
+            <li>Analyzed requirements and handled development and deployment.</li>
+            <li>Attended weekly client calls.</li>
+            <li>Improved the application with the team and resolved issues and code conflicts.</li>
+          </ul></dd>
+          <dt>Technology</dt><dd>C#, .NET Compact Framework 3.5, WPF, LINQ to XML, Web API, Microsoft Exchange Server 2007/2010/2013, Office 365</dd>
+        </dl>
+      </article>
+
+      <article class="job">
+        <h4>Employee management ERP system</h4>
+        <p>An ERP system that centralizes employee data and processes across administration, accounts, attendance, payroll, human resources and absence management.</p>
+        <dl>
+          <dt>Role</dt><dd>Development and support</dd>
+          <dt>Contribution</dt><dd><ul>
+            <li>Analyzed requirements, defined scope and estimated tasks.</li>
+            <li>Handled end-to-end delivery and resolved issues.</li>
+            <li>Coordinated the team and attended daily meetings.</li>
+            <li>Monitored deployments, supported unit testing and improved the application.</li>
+            <li>Helped the team with application issues and defects.</li>
+          </ul></dd>
+          <dt>Technology</dt><dd>ASP.NET MVC 4, Web API (.NET Core), jQuery, HTML5, CSS3, SQL Server 2012</dd>
+        </dl>
+      </article>
+
+      <h3>Education</h3>
+      <ul>
+        <li>Master of Computer Application (MCA), Ahmedabad University</li>
+        <li>Bachelor of Computer Application (BCA)</li>
+      </ul>
     </div>
-  </section>
+  </div>
+</section>
 
   <section class="contact" id="contact">
   <div class="wrap">
